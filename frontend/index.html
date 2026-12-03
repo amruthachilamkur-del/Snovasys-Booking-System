@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snovasys Event Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Snovasys Events</h1>
+        <p>Book your favourite events easily</p>
+    </header>
+
+    <main class="container">
+
+        <section class="form-box">
+            <h2>Register</h2>
+
+            <input type="text" id="regName" placeholder="Full Name">
+            <input type="email" id="regEmail" placeholder="Email">
+            <input type="password" id="regPassword" placeholder="Password">
+
+            <select id="regRole">
+                <option value="user">User</option>
+                <option value="organiser">Organiser</option>
+            </select>
+
+            <button onclick="register()">Register</button>
+        </section>
+
+        <section class="form-box">
+            <h2>Login</h2>
+
+            <input type="email" id="loginEmail" placeholder="Email">
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <button type="button" onclick="login()">Login</button>
+        </section>
+
+        <p id="message"></p>
+        <section class="events-section">
+    <h2>Available Events</h2>
+    <div id="eventsList">
+        Loading events...
+    </div>
+</section>
+<section class="events-section">
+    <h2>My Bookings</h2>
+    <button type="button" onclick="loadMyBookings()">View My Bookings</button>
+    <div id="myBookingsList">
+        Click the button to view your bookings.
+    </div>
+</section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
